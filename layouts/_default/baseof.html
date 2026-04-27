@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ .Title }}</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>🌿 NutriPlan</h2>
+    <p class="tagline">Solusi praktis menu sehat</p>
+
+    <nav>
+      <a class="active">🏠 Beranda</a>
+      <a>📋 Buat Rencana Menu</a>
+      <a>🍽 Menu Saya</a>
+      <a>🛒 Daftar Belanja</a>
+      <a>📦 Food Prep</a>
+      <a>⚙️ Pengaturan</a>
+    </nav>
+
+    <div class="promo">
+      <p>Yuk hidup sehat!</p>
+      <button>Mulai</button>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+</div>
+
+</body>
+</html>
